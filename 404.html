@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Redirection — 11e REI</title>
+<meta name="robots" content="noindex">
+<script>
+  // Ancienne adresse inconnue : on renvoie vers la meme page sur le site principal, sans ".html".
+  var chemin = location.pathname.replace(/\/index\.html$/, "/").replace(/\.html$/, "").replace(/\/+$/, "");
+  location.replace("https://www.11regimentetranger.com" + (chemin || "/") + location.hash);
+</script>
+</head>
+<body>
+<p>Cette page a déménagé. <a href="https://www.11regimentetranger.com/">Aller sur le site du 11e REI</a></p>
+</body>
+</html>
